@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medi AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 Medi AI</h1>
+      <p class="sub">Describe your symptoms (e.g., fever, cough, headache) for a quick suggestion.</p>
+      <button id="symptoms-toggle" class="ghost">Show supported symptoms</button>
+      <div id="symptoms-list" class="symptoms hidden">
+        fever, cough, sore_throat, runny_nose, sneezing, headache, fatigue, chills, muscle_pain,
+        joint_pain, rash, abdominal_pain, diarrhea, vomiting, nausea, loss_of_appetite, night_sweats,
+        weight_loss, jaundice, dark_urine, bloody_stool, confusion, stiff_neck, swollen_glands,
+        skin_lesions, itching, blisters, ulcers, paralysis, bite_exposure
+      </div>
+    </header>
+
+    <main>
+      <div id="chat-box" class="chat-box"></div>
+      <div class="input-row">
+        <input id="user-input" type="text" placeholder="Type your message or symptoms..." />
+        <button id="send-btn">Send</button>
+      </div>
+    </main>
+
+    <footer class="emergency">
+      <div>🚑 Emergency: <strong>102</strong></div>
+      <div>☣️ Poison Control: <strong>1800-425-1213</strong></div>
+      <div>🧠 Mental Health: <strong>14416</strong></div>
+    </footer>
+    <div class="disclaimer">
+  ⚠️ <strong>Disclaimer:</strong> Medi AI provides health suggestions based on symptoms, 
+  but it is <strong>not a substitute</strong> for professional medical advice, diagnosis, or treatment. 
+  Always consult a licensed doctor for proper guidance.
+</div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

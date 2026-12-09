@@ -1,0 +1,7 @@
+flask
+transformers
+torch
+xgboost
+scikit-learn
+joblib
+numpy
